@@ -78,10 +78,10 @@
                     <span>Airport Transport</span>
                 </div>
 
-                <div class="nav-div" title="Charter Services" id="chartterServicesPage"
+                <div class="nav-div" title="Chartter Services" id="chartterServicesPage"
                     onclick="_getActivePage({page:'chartterServicesPage', divid:'chartterServicesPage'});">
                     <i class="bi bi-bus-front"></i>
-                    <span>Charter Services</span>
+                    <span>Chartter Services</span>
                 </div>
 
                 <div class="nav-div" title="Service Locations" id="serviceLocationsPage"

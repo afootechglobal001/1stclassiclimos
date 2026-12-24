@@ -68,7 +68,8 @@ $userDeviceId = getBrowserId();
     var fleetPixPath = websiteUrl + '/uploaded_files/fleets'; /// For Fleet Pictures Path //
     var packageDealsPixPath = websiteUrl + '/uploaded_files/tour-packages'; /// For Tour Packages Pictures Path //
     var wineTourPixPath = websiteUrl + '/uploaded_files/wine-tour'; /// For Wine Tours Pictures Path //
-    var placeOfInterestPixPath = websiteUrl + '/uploaded_files/place-of-interest'; /// For Wine Tours Pictures Path //
+    var resortPixPath = websiteUrl + '/uploaded_files/resort'; /// For Wine Tours Pictures Path //
+    var airportsPixPath = websiteUrl + '/uploaded_files/airport-pix'; /// For Wine Tours Pictures Path //
     
     var pageCategory = {
         SERVICE: 'SERVICE',
@@ -76,5 +77,9 @@ $userDeviceId = getBrowserId();
         FLEET: 'FLEET',
         PACKAGE_DEAL: 'PACKAGE_DEAL', 
         WINE_TOUR: 'WINE_TOUR',
+        AIRPORT_TRANSPORTATION: 'AIRPORT_TRANSPORTATION',
+        CHARTTER_SERVICES: 'CHARTTER_SERVICES',
+        RESORT: 'RESORT',
+        AIRPORT: 'AIRPORT',
     }
 </script>

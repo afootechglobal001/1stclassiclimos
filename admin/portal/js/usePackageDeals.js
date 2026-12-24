@@ -170,7 +170,7 @@ function _renderPackageDealsData(data) {
                     <div class="btn-div">
                         <button class="btn" title="EDIT PACKAGE DEAL"
                             onclick="">
-                            <i class="bi-pencil-square"></i> EDIT
+                            <i class="bi-pencil-square"></i> EDIT DEAL
                         </button>
 
                         <button class="btn del-btn" title="DELETE PACKAGE DEAL"

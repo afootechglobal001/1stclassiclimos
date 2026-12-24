@@ -102,7 +102,7 @@
                         </div>
 
                         <div class="title-div">FAQ ANSWER</div>
-                        <script src="<?php echo $websiteUrl ?>/portal/js/TextEditor.js" referrerpolicy="origin"></script>
+                        <script src="<?php echo $websiteUrl ?>/admin/portal/js/TextEditor.js" referrerpolicy="origin"></script>
                         <script>
                             $(document).ready(function () {
                                 tinymce.init({

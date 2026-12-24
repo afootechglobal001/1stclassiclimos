@@ -25,6 +25,10 @@ switch ($action){
 		require_once('fleet-content.php');
 		require_once('wine-tour-content.php');
 		require_once('package-deals-content.php');
+		require_once('airport-transfer-content.php');
+		require_once('chartter-services.php');
+		require_once('resort-content.php');
+		require_once('airport-content.php');
 	break;
 
 	case 'get_form':
@@ -47,6 +51,10 @@ switch ($action){
 		require_once('fleet-content.php');
 		require_once('wine-tour-content.php');
 		require_once('package-deals-content.php');
+		require_once('airport-transfer-content.php');
+		require_once('chartter-services.php');
+		require_once('resort-content.php');
+		require_once('airport-content.php');
 	break;
 
 	case 'uploadPagePix':

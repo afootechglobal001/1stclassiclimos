@@ -1884,7 +1884,7 @@ function _renderPlaceOfInterestData(data, pageContainer) {
                 <a href="${item?.website}" target="_blank" rel="noopener noreferrer">
                     <div class="image">
                         <img
-                            src="${placeOfInterestPixPath}/${item?.image}" 
+                            src="${resortPixPath}/${item?.image}" 
                             alt="${item?.name}"
                             loading="lazy"
                         />
