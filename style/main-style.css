@@ -432,11 +432,13 @@ header .header-bottom .header-bottom-inner nav {
   justify-content: space-between;
   align-items: center;
   gap: 10px;
-  background: var(--site-nav-bg);
   backdrop-filter: blur(20px);
   height: 55px;
   padding: 0px 8px;
   border-radius: 50px;
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(30px);
+  border: solid 1px rgba(255, 255, 255, 0.1);
 }
 
 header.scrolled .header-bottom .header-bottom-inner nav {
@@ -737,21 +739,40 @@ header .header-bottom .header-bottom-inner .btn-div .mobile-btn:hover {
   width: 100%;
   height: calc(100% - 90px);
   padding-top: 90px;
-  background-image:
-    linear-gradient(
-      -50deg,
-      rgba(0, 0, 0, 0) 0%,
-      rgba(0, 0, 0, 0) 35%,
-      rgba(0, 0, 0, 0.644) 60%,
-      rgba(0, 0, 0, 0.8) 90%
-    ),
-    url("../all-images/body-pix/slide.jpg");
-  background-size: cover;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  overflow: hidden;
+  isolation: isolate;
 }
+
+/* Background Video */
+.slide-div video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+/* Gradient Overlay */
+.slide-div::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: 
+  linear-gradient(90deg, 
+  rgba(5, 5, 5, 0.96) 0%, 
+  rgba(5, 5, 5, 0.77) 43%,
+  rgba(5, 5, 5, 0.28) 75%, 
+  rgba(5, 5, 5, 0.55) 100%), 
+  linear-gradient(0deg, #080808 0%, transparent 25%,
+  rgba(0, 0, 0, 0.18) 100%);
+  z-index: -1;
+}
+
 
 .slide-div .content-back-div {
   width: 85%;
@@ -761,6 +782,9 @@ header .header-bottom .header-bottom-inner .btn-div .mobile-btn:hover {
   display: flex;
   flex-direction: column;
   gap: 60px;
+  position: relative;
+  z-index: 1;
+  width: 100%;
 }
 
 .slide-div .content-back-div .text-content-div {
@@ -823,7 +847,7 @@ header .header-bottom .header-bottom-inner .btn-div .mobile-btn:hover {
   padding: 0px 20px;
   color: var(--text-white);
   background: var(--primary-color);
-  font-size: 16px;
+  font-size: 15px;
   border-radius: 25px;
   font-family: sub-title-font;
   transition: all 0.2s ease-in 0.2s;
@@ -837,14 +861,20 @@ header .header-bottom .header-bottom-inner .btn-div .mobile-btn:hover {
 
 .slide-div .content-back-div .text-content-div .btn-div .variant-btn {
   color: var(--text-white);
-  border: 1px solid var(--secondary-color);
-  background-color: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(20px);
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(30px);
+  border: solid 1px rgba(255, 255, 255, 0.2);
 }
 
 .slide-div .content-back-div .text-content-div .btn-div .btn:hover {
   background: var(--secondary-color);
   color: var(--text-white);
+}
+
+.slide-div .content-back-div .text-content-div .btn-div .variant-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--secondary-color);
+  border-color: var(--secondary-color);
 }
 
 .slide-div .content-back-div .text-content-div .features-wrapper {
@@ -909,7 +939,7 @@ header .header-bottom .header-bottom-inner .btn-div .mobile-btn:hover {
   .feature-div
   .content
   h3 {
-  font-size: 16px;
+  font-size: 15px;
   font-family: sub-title-font;
 }
 
@@ -920,7 +950,7 @@ header .header-bottom .header-bottom-inner .btn-div .mobile-btn:hover {
   .feature-div
   .content
   p {
-  font-size: 13px;
+  font-size: 12px;
   line-height: 18px;
   text-align: left;
 }
@@ -946,17 +976,6 @@ header .header-bottom .header-bottom-inner .btn-div .mobile-btn:hover {
 }
 
 @media (max-width: 500px) {
-  .slide-div {
-    background: none;
-  }
-  .slide-div::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    background: rgba(0, 0, 0, 0.5);
-    pointer-events: none;
-  }
   .slide-div .content-back-div .text-content-div h1 {
     text-align: center;
   }

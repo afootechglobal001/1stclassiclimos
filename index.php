@@ -31,6 +31,10 @@
 
     <div class="slide-section">
         <div class="slide-div">
+            <video autoplay muted loop playsinline preload="metadata"
+                poster="<?php echo $websiteUrl ?>/all-images/body-pix/slide.jpg">
+                <source src="<?php echo $websiteUrl ?>/all-images/slide-video/hero-video.mp4" type="video/mp4">
+            </video>
             <div class="content-back-div">
                 <div class="text-content-div animated fadeIn">
                     <div class="top-content">
@@ -43,10 +47,13 @@
                         corporate travel, private car service.</p>
 
                     <div class="btn-div">
-                        <button class="btn" title="Make Reservation Now"><i class="bi bi-calendar2-check-fill"></i> Make
-                            Reservation Now</button>
-                        <button class="btn variant-btn" title="Make Reservation Now"><i class="bi-car-front-fill"></i>
-                            Explore Our Fleets</button>
+                        <a href="<?php echo $websiteUrl ?>/bookings" class="btn" title="Make Reservation Now">
+                            Make Reservation Now <i class="bi bi-calendar2-check-fill"></i>
+                        </a>
+
+                        <a href="<?php echo $websiteUrl ?>/fleet" class="btn variant-btn" title="Explore Our Fleets">
+                            Explore Our Fleets <i class="bi bi-car-front-fill"></i>
+                        </a>
                     </div>
 
                     <div class="features-wrapper">

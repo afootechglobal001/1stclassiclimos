@@ -14,7 +14,7 @@ function _getActiveLink(divid) {
 
 function _removeClass() {
   $(
-    "#dashboard, #topDashboard, #topPendingRequestPage, #customerPage, #pendingRequestPage, #adminPage, #wineTourPage, #fleetPage, #packageDealsPage, #airportTransportPage, #blogPage, #faqPage, #serviceLocationsPage, #chartterServicesPage, #reportPage, #settingsPage",
+    "#dashboard, #topDashboard, #topPendingRequestPage, #customerPage, #pendingRequestPage, #adminPage, #wineTourPage, #fleetPage, #packageDealsPage, #airportTransportPage, #blogPage, #faqPage, #serviceLocationsPage, #chartterServicesPage, #reportPage, #resortPage, #settingsPage",
   ).removeClass("active-li");
 }
 

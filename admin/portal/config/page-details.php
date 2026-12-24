@@ -177,6 +177,58 @@
                 </div>
             <?php } ?>
 
+            <?php if ($pageCategory == 'RESORT') { ?>
+                <div class="text-field-wrapper">
+                    <div class="text_field_container" id="address_container">
+                        <script>
+                            textField({
+                                id: 'address',
+                                title: 'Resort Address',
+                                value: useEachPageSession?.address ?? ''
+                            });
+                        </script>
+                    </div>
+                </div>
+
+                <div class="text-field-wrapper">
+                    <div class="text_field_container" id="phoneNumber_container">
+                        <script>
+                            textField({
+                                id: 'phoneNumber',
+                                title: 'Resort Phone Number',
+                                value: useEachPageSession?.phoneNumber ?? ''
+                            });
+                        </script>
+                    </div>
+                </div>
+
+                <div class="text-field-wrapper">
+                    <div class="text_field_container" id="website_container">
+                        <script>
+                            textField({
+                                id: 'website',
+                                title: 'Resort Website Url',
+                                value: useEachPageSession?.website ?? ''
+                            });
+                        </script>
+                    </div>
+                </div>
+            <?php } ?>
+
+            <?php if ($pageCategory == 'AIRPORT') { ?>
+                <div class="text-field-wrapper">
+                    <div class="text_field_container" id="website_container">
+                        <script>
+                            textField({
+                                id: 'website',
+                                title: 'Airport Website Url',
+                                value: useEachPageSession?.website ?? ''
+                            });
+                        </script>
+                    </div>
+                </div>
+            <?php } ?>
+
             <div class="text_field_container" id="statusId_container">
                 <script>
                     selectField({

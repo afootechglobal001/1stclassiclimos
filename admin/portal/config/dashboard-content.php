@@ -173,9 +173,9 @@
                     </div>
                 </div>
 
-                <div class="statistics-div upcoming-card" id="servicePage"
+                <div class="statistics-div upcoming-card" id="airportTransportPage"
                     title="Manage Airport Transport"
-                    onclick="_getActivePage({page:'servicePage', divid:'servicePage'});">
+                    onclick="_getActivePage({page:'airportTransportPage', divid:'airportTransportPage'});">
 
                     <div class="statistics-inner-div">
                         <div class="statistics-top-div">
@@ -203,9 +203,9 @@
                     </div>
                 </div>
 
-                <div class="statistics-div upcoming-card" id="charterServicePage"
+                <div class="statistics-div upcoming-card" id="chartterServicesPage"
                     title="Manage Charter Services"
-                    onclick="_getActivePage({page:'charterServicePage', divid:'charterServicePage'});">
+                    onclick="_getActivePage({page:'chartterServicesPage', divid:'chartterServicesPage'});">
 
                     <div class="statistics-inner-div">
                         <div class="statistics-top-div">

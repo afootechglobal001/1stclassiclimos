@@ -1395,21 +1395,22 @@ main {
     gap: 20px 1.5%;
 }
 
-.fleet-div{
-	position: relative;
-	background: linear-gradient(
-		-120deg,
-		var(--card-bg-gradient-start),
-		var(--card-bg-gradient-end)
-	); 
-	width:23.7%;
-	max-width: 380px;
-	flex-grow: 1;
-	border: var(--general-border-color) 1px solid;
-	cursor:pointer;
-	border-radius: 15px;
-	flex-direction: column;
-	transition:all 0.2s ease-in 0.2s;
+.fleet-div {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(
+        -120deg,
+        var(--card-bg-gradient-start),
+        var(--card-bg-gradient-end)
+    );
+    width: 23.7%;
+    max-width: 380px;
+    flex-grow: 1;
+    border: var(--general-border-color) 1px solid;
+    cursor: pointer;
+    border-radius: 15px;
+    transition: all 0.2s ease-in 0.2s;
 }
 
 .fleet-div:hover{
@@ -1506,10 +1507,12 @@ main {
 
 
 .fleet-div .content-div {
-	display: flex;
-	flex-direction: column;
-	gap: 12px;
-	padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 15px;
+    position: relative;
+    flex: 1;
 }
 
 .fleet-div .content-div .top-contents{
@@ -1518,20 +1521,29 @@ main {
 	flex-direction: column;
 }
 
+.fleet-div .content-div .top-contents .date-wrapper{
+	display: flex;
+	align-items: center;
+	gap: 4px;
+}
+
 .fleet-div .content-div .top-contents .date{
 	color: var(--sub-body-color);
 	font-size: 12px;
 	font-family: sub-title-font;
 }
 
+.fleet-div .content-div .top-contents .date i{
+	color: var(--primary-color);
+}
 
 .fleet-div .content-div .top-contents .date span{
 	color: var(--primary-color);
 }
 
 .fleet-div .content-div .top-contents h2{
-	font-size:20px;
-	line-height: 25px;
+	font-size:17px;
+	line-height: 22px;
 	font-family: sub-title-font;
 	transition:all 0.2s ease-in 0.2s;
 }
@@ -1539,10 +1551,9 @@ main {
 .fleet-div .content-div .top-contents p{
 	color: var(--text-color);
 	text-align: justify;
-	font-size: 14px;
+	font-size: 13px;
 	font-family: body-font;
 }
-
 
 .fleet-div .content-div:hover .top-contents h2{
 	color: var(--primary-color);
@@ -1556,8 +1567,12 @@ main {
 	padding-top: 12px;
 }
 
+.fleet-div .content-div .resort-spec-wrapper{
+	flex-direction: column;
+}
+
 .fleet-div .content-div .spec-wrapper .spec-div{
-	width: 50%;
+	width: 100%;
 	display: flex;
 	gap: 10px;
 	align-items: center;
@@ -1565,6 +1580,7 @@ main {
 	border-radius: 10px;
 	border: var(--filter-border) 1px solid;
 	padding: 7px 18px;
+	box-sizing: border-box;
 }
 
 .fleet-div .content-div .spec-wrapper .spec-div .icon{
@@ -1602,13 +1618,15 @@ main {
 	font-size: 13px;
 }
 
-.fleet-div .content-div .bottom-div{
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	gap: 10px;
-	border-top: var(--filter-border) 1px solid;
-	padding-top: 10px;
+.fleet-div .content-div .bottom-div {
+    width: 100%;
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    border-top: var(--filter-border) 1px solid;
+    padding-top: 10px;
 }
 
 .fleet-div .content-div .bottom-div .price-div{
@@ -1650,7 +1668,7 @@ main {
   cursor: pointer;
   border-radius: 25px;
   font-family: sub-title-font;
-  font-size: 11px;
+  font-size: 10px;
   color: var(--text-white);
   background:var(--primary-color);
   background-size: 100%;
@@ -1664,6 +1682,11 @@ main {
   background-size: 200% 100%;
   background-position: right;
   transform: scale(1.05); /* subtle hover grow */
+}
+
+.fleet-div .content-div .bottom-div .btn-div .btn.view-btn{
+  color: var(--sub-body-color);
+  background:var(--bg-color2);
 }
 
 .fleet-div .content-div .bottom-div .btn-div .del-btn{
@@ -2164,7 +2187,7 @@ main {
 }
 
 .faq-back-div{
-	border: 1px solid #002F45;
+	border: 1px solid var(--primary-color);
 	border-top: 0px;
 	border-radius:5px;
 	width:100%;
@@ -2175,10 +2198,10 @@ main {
 
 .faq-back-div .title-div{
 	height:45px;
-	border: 1px solid #002F45;
+	border: 1px solid var(--primary-color);
 	border-left: 0px;
 	border-right: 0px;
-	background: rgba(0, 47, 69, 0.904);
+	background: var(--primary-color);
 	box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
 	padding:0px 10px;
 	border-radius:5px 5px 0px 0px;

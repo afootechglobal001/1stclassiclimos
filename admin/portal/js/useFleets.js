@@ -153,7 +153,7 @@ function _renderFleetData(data) {
                     <div class="btn-div">
                         <button class="btn" title="EDIT FLEET"
                             onclick="_getForm({page: 'editPagesForm', pageCategory: 'FLEET', id: '${item.pageId}', url: portalMiddleWareUrl});">
-                            <i class="bi-pencil-square"></i> EDIT
+                            <i class="bi-pencil-square"></i> EDIT FLEET
                         </button>
 
                         <button class="btn del-btn" title="DELETE FLEET"

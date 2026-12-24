@@ -106,23 +106,10 @@
                         </li>
                     </a>
 
-                    <li id="expand-li"
-                        class="services <?php if (strstr($websiteAutoUrl, "$websiteUrl/airport-transportation-limousine-car-service")) {?> active <?php }?>">
-                        <a href="<?php echo $websiteUrl?>/airport-transportation-limousine-car-service" title="Services">
-                            <i class="bi-plus"></i> Services </a>
-
-                        <ul class="animated fadeIn">
-                            <li class="li" title="Airport Transportation">
-                                Airport Transportation
-                            </li>
-                            <li class="li" title="Corporate Transportation Black Car Services">
-                                Corporate Transportation Black Car Services
-                            </li>
-                            <li class="li" title="Point to Point Transportation Limousine Car Service">
-                                Point to Point Transportation Limousine Car Service
-                            </li>
-                        </ul>
-                    </li>
+                    <a href="<?php echo $websiteUrl?>/airport-transportation-limousine-car-service" title="Services">
+                        <li class="services <?php if (strstr($websiteAutoUrl, "$websiteUrl/airport-transportation-limousine-car-service")) {?> active <?php }?>">
+                            Services </a>
+                        </li>
 
                     <a href="<?php echo $websiteUrl?>/tour-special-package-deals" title="Package Deals">
                         <li
