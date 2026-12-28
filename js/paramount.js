@@ -20,8 +20,8 @@ function _getPage(options) {
 			success: function (html) {
         $("#" + pageContainer).html(html);
         //// Initialize Map ////
-        if ($("#map").length && typeof initMap === "function") {
-          initMap();
+        if ($("#map").length && typeof initMap === "function" && typeof google !== "undefined" && google.maps) {
+            initMap();
         }
 			},
 		});

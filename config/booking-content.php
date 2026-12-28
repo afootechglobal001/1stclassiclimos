@@ -55,12 +55,7 @@
                             <div class="flex-cont">
                                 <div class="text_field_container" id="pickupDate_container">
                                     <script>
-                                        textField({
-                                            id: 'pickupDate',
-                                            title: 'Pickup Date',
-                                            type: 'date',
-                                            applyBorder: true,
-                                        });
+                                        _initPickupDateField();
                                     </script>
                                 </div>
 

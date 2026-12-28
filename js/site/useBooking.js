@@ -11,6 +11,24 @@ function _getBookingNextPage(props) {
     });
 }
 
+//// Initialize Pickup Date Field ////
+function _initPickupDateField() {
+    const today = new Date();
+
+    const pickupMinDate = [
+        today.getFullYear(),
+        String(today.getMonth() + 1).padStart(2, '0'),
+        String(today.getDate()).padStart(2, '0')
+    ].join('-');
+
+    textField({
+        id: 'pickupDate',
+        title: 'Pickup Date',
+        type: 'date',
+        applyBorder: true,
+        min: pickupMinDate,
+    });
+}
 
 //// Update Progress ////
 function _updateProgress(page) {
@@ -36,6 +54,7 @@ function _updateProgress(page) {
     });
 }
 
+/// Change Booking Type ////
 function changeBookingType(bookingType) {
     // Allow only valid booking types
     const validTypes = ['airport-transfer', 'point-to-point', 'hourly', 'flat-rate'];
@@ -63,6 +82,7 @@ function changeBookingType(bookingType) {
     }
 }
 
+//// Get Select Service Type ///
 function _getSelectServiceType(fieldId) {
     try {
         /*
@@ -128,6 +148,7 @@ function _getSelectServiceType(fieldId) {
     }
 }
 
+/// Get Select Meet and greet ////
 function _getSelectMeetAndGreet(fieldId) {
     try {
         /*
@@ -202,6 +223,8 @@ function _getSelectMeetAndGreet(fieldId) {
     }
 }
 
+
+/// Get Select Airlines ////
 function _getSelectAirline(fieldId) {
     try {
         /*
@@ -748,7 +771,13 @@ function _renderBookingExtraOptions(data) {
     }
 }
 
+//// Clear Booking Selection Session ////
 function _clearBookingSelectionSession() {
     sessionStorage.removeItem("selectedFleetId");
     sessionStorage.removeItem("selectedMeetAndGreetId");
 }
+
+
+
+
+
