@@ -13,6 +13,8 @@ function textField(options) {
     rows = null,
     icon = "",
     applyBorder = false,
+    min = null,
+    max = null,
   } = options;
 
   const isPassword = type === "password";
@@ -32,7 +34,9 @@ function textField(options) {
             ${oninputFunction ? `oninput="${oninputFunction}"` : ""}
 
 			${readonly ? "readonly" : ""}
-			${maxlength ? `maxlength="${maxlength}"` : ""}/>
+			${maxlength ? `maxlength="${maxlength}"` : ""}
+      ${min ? `min="${min}"` : ""}
+      ${max ? `max="${max}"` : ""}/>
           <div class="placeholder">${icon ? `${icon}` : ""} ${title}:</div>
 		  <div class="issueText" id="issue_${id}"></div>
       ${isPassword ? `<span class="toggle-password" data-target="${id}"><i class='bi bi-eye-fill'></i></span>` : ""}

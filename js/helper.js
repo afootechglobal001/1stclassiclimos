@@ -105,11 +105,11 @@ function initMap() {
   if (mapElement) {
     map = new google.maps.Map(document.getElementById("map"), {
     center: {
-      lat: 31.9686,
+    lat: 31.9686,
       lng: -99.9018,
     },
-    zoom: 7,
-});
+    zoom: 12,
+  });
 
     // Directions service
     directionsService = new google.maps.DirectionsService();
